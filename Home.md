@@ -1,1 +1,32 @@
-Home
+## Codebase
+프로토타입이기 때문에 create-react-app(typescript) 기반으로 필요한 라이브러리만 몇 개 추가하였습니다.
+<br>
+<br>
+## 브라우저 지원
+Html5 스펙 중 Canvas, Blob 을 사용하기 때문에 IE 10 이상 지원 가능합니다.
+
+모바일 브라우저에서도 파일 다운로드 가능합니다.
+<br>
+<br>
+## 미리보기 화면  
+Object 태그 추가하는 방식으로 SVG 를 바로 화면에 보여주는 방식을 사용하였습니다.
+<br>
+<br>
+## 이미지 저장
+버튼 누르면 SVG -> Canvas(hidden) 에 렌더링 -> Canvas를 Blob 형태로 바꾸어 이미지로 저장
+<br>
+<br>
+## Canvg
+SVG 파일을 Canvas 로 변경해주는 라이브러리 
+https://github.com/canvg/canvg  
+<br>
+<br>
+## FileSaver.js
+Blob 데이타를 파일로 변환하여 다운로드 해주는 라이브러리
+https://www.npmjs.com/package/file-saver
+<br>
+<br>
+## 미리보기 페이지
+미리보기 페이지 : https://940xs.csb.app/
+
+미리보기 페이지 (with editor) : https://codesandbox.io/s/recursing-cohen-940xs?fontsize=14&hidenavigation=1&theme=dark
