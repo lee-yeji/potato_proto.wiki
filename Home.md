@@ -14,7 +14,9 @@ Object 태그 추가하는 방식으로 SVG 를 바로 화면에 보여주는 �
 <br>
 <br>
 ## 이미지 저장
-버튼 누르면 SVG -> Canvas(hidden) 에 렌더링 -> Canvas를 Blob 형태로 바꾸어 이미지로 저장
+버튼 누르면 PNG -> Canvas(hidden) 에 렌더링 -> Canvas를 Blob 형태로 바꾸어 이미지로 저장 합니다. <br>
+Konva 라이브러리 활용. <br>
+이미지 저장 관련 기능은 Canvas 컴포넌트에 구현 
 <br>
 <br>
 ## Konva
