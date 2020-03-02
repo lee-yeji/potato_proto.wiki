@@ -16,9 +16,10 @@ Object 태그 추가하는 방식으로 SVG 를 바로 화면에 보여주는 �
 버튼 누르면 SVG -> Canvas(hidden) 에 렌더링 -> Canvas를 Blob 형태로 바꾸어 이미지로 저장
 <br>
 <br>
-## Canvg
-SVG 파일을 Canvas 로 변경해주는 라이브러리 
-https://github.com/canvg/canvg  
+## Konva
+이미지를 캔버스 위에 뿌려주거나 캔버스를 Blob 파일로 바꿔줄 수 있는 라이브러리
+Stage, Layer 개념이 있어서 그 위에 그린다. 
+https://konvajs.org/
 <br>
 <br>
 ## FileSaver.js
